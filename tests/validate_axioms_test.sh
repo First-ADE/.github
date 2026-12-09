@@ -20,8 +20,11 @@ function test_script_checks_for_license() {
   assert_contains "LICENSE" "$(cat "$SCRIPT")"
 }
 
-function test_script_validates_shebangs() {
-  assert_contains "shebang" "$(cat "$SCRIPT")"
+function test_script_validates_independence_and_status() {
+  local content
+  content="$(cat "$SCRIPT")"
+  assert_contains "## Independence" "$content"
+  assert_contains "Status:" "$content"
 }
 
 function test_script_has_failure_exit_path() {

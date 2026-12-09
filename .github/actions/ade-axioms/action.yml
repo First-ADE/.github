@@ -1,5 +1,5 @@
 name: ADE axioms
-description: Run the First-ADE axiom validator (A1-A4, A6-A9) against the calling repository.
+description: Run the First-ADE org axiom validator (A1, A8, A9) against the calling repository.
 author: Brandon Fox
 
 inputs:
